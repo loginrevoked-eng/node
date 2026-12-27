@@ -1,4 +1,6 @@
-build/cli/cli.o: cli/cli.c cli/cli.h cli/value.h cli/../log/log.h
+build/cli/cli.o: cli/cli.c cli/internals.h cli/cli.h cli/value.h \
+ cli/map.h
+cli/internals.h:
 cli/cli.h:
 cli/value.h:
-cli/../log/log.h:
+cli/map.h:

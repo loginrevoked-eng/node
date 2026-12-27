@@ -1,7 +1,7 @@
 #include <stdlib.h>
 #include <string.h>
 
-#include "../log/log.h"
+#include "../common/log.h"
 #include "value.h"
 
 Value Value_FromLL(long long v)

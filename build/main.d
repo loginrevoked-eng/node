@@ -1,13 +1,20 @@
-build/main.o: main.c cfg.h autorun.h cli/cli.h cli/value.h log/log.h \
- daemon.h runtime.h setup.h bot.h uninstall.h utils.h
-cfg.h:
-autorun.h:
-cli/cli.h:
-cli/value.h:
-log/log.h:
-daemon.h:
-runtime.h:
-setup.h:
-bot.h:
-uninstall.h:
-utils.h:
+build/main.o: main.c common/cfg.h common/../cli/cli.h \
+ common/../cli/value.h common/../setup/tx/setup.h \
+ common/../setup/tx/../utils/utils.h \
+ common/../setup/tx/../utils/autorun.h \
+ common/../setup/tx/../../daemon/subp.h common/log.h common/runtime.h \
+ daemon/daemon.h daemon/../common/cfg.h setup/uninstall/uninstall.h \
+ setup/uninstall/../utils/autorun.h
+common/cfg.h:
+common/../cli/cli.h:
+common/../cli/value.h:
+common/../setup/tx/setup.h:
+common/../setup/tx/../utils/utils.h:
+common/../setup/tx/../utils/autorun.h:
+common/../setup/tx/../../daemon/subp.h:
+common/log.h:
+common/runtime.h:
+daemon/daemon.h:
+daemon/../common/cfg.h:
+setup/uninstall/uninstall.h:
+setup/uninstall/../utils/autorun.h:
